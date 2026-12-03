@@ -24,8 +24,13 @@ no expiry. This release does not collect usage or online status.
 
 ## Updates
 
-Each edition has a separate signed update feed. Automatic checks require a
-configured update address. The update-hosting setup does not activate software.
+Version 2.7.1 includes the official signed update address for each edition.
+When the tool opens online, it checks for a newer published version. Use Update
+Now or Settings > Check for updates to download and install inside the tool.
+Customers do not need a GitHub account or browser visit. Update checks can be
+disabled in Settings and do not control license validity or collect activity.
+Older copies without an update address need version 2.7.1 manually once.
+Activation still requires a valid TRK key.
 
 Developed by TRK - TV Repair Kathmandu.
 
