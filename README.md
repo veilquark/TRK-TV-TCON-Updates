@@ -8,7 +8,7 @@ The original firmware is preserved and converted data is saved as a separate fil
 
 ## Current downloads
 
-Both Windows64 and Compatibility32 are **v2.8.3**.
+Both Windows64 and Compatibility32 are **v2.8.4**.
 
 ## Downloads
 
